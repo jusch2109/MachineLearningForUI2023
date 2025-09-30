@@ -1,0 +1,21 @@
+Epoch: 399 	 Forwardpropagation finished.
+Epoch 399 	 Loss: 0.2900219813474633.
+Epoch 399 	 Accuracy: 0.9595910658564625
+Epoch: 399 	 Backpropagation finished.
+Epoche 399 finished.
+ Accuracy: 0.9184430941041222
+Trainingsdata: Accuracy of 0 is 0.8786313121466173
+Trainingsdata: Accuracy of 1 is 0.9156686626746507
+Trainingsdata: Accuracy of 2 is 0.9559138016121073
+Trainingsdata: Accuracy of 3 is 0.9428112648221344
+Trainingsdata: Overall accuracy is 0.9184430941041222
+Trainingsdata F1 score per class: [0.88806779 0.91772943 0.94426389 0.93731197]
+Trainingsdata F1 score: 0.9218432705724813
+ Accuracy: 0.9152360515021459
+Validationdata: Accuracy of 0 is 0.8684087727484834
+Validationdata: Accuracy of 1 is 0.9167327517842981
+Validationdata: Accuracy of 2 is 0.9510173323285607
+Validationdata: Accuracy of 3 is 0.9436698271054099
+Validationdata: Overall accuracy is 0.9152360515021459
+Validationdata F1 score: [0.87928183 0.91491888 0.9435514  0.93661777]
+Validationdata F1 score: 0.9185924700972457

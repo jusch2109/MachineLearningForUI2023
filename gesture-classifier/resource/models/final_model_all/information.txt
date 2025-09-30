@@ -1,0 +1,46 @@
+Layers: [100, 100, 8]
+Epochs: 350
+Learning Rate: 0.3
+Lambda: 0.1
+
+ #####################
+
+Epoch: 348 	 Forwardpropagation finished.
+Epoch 348 	 Loss: 0.38271798401856655.
+Epoch 348 	 Accuracy: 0.9719781053544331
+Epoch: 348 	 Backpropagation finished.
+Epoche 348 finished.
+
+ #####################
+
+Epoch: 349 	 Forwardpropagation finished.
+Epoch 349 	 Loss: 0.38226202626203515.
+Epoch 349 	 Accuracy: 0.9720052026880555
+Epoch: 349 	 Backpropagation finished.
+Epoche 349 finished.
+ Accuracy: 0.887587253414264
+Trainingsdata: Accuracy of 0 is 0.8556284836172319
+Trainingsdata: Accuracy of 1 is 0.8682674449456089
+Trainingsdata: Accuracy of 2 is 0.8769149498151083
+Trainingsdata: Accuracy of 3 is 0.8691236978026788
+Trainingsdata: Accuracy of 4 is 0.9278899903107998
+Trainingsdata: Accuracy of 5 is 0.9281745493969372
+Trainingsdata: Accuracy of 6 is 0.9156896981790971
+Trainingsdata: Accuracy of 7 is 0.9016097240473062
+Trainingsdata: Overall accuracy is 0.887587253414264
+Trainingsdata F1 score per class: [0.85645384 0.8751755  0.87923729 0.87513773 0.92280039 0.92691839
+ 0.91729135 0.89836334]
+Trainingsdata F1 score: 0.8939222294356108
+ Accuracy: 0.88410488831337
+Validationdata: Accuracy of 0 is 0.8520346737298339
+Validationdata: Accuracy of 1 is 0.8695121951219512
+Validationdata: Accuracy of 2 is 0.879472693032015
+Validationdata: Accuracy of 3 is 0.8648540583766493
+Validationdata: Accuracy of 4 is 0.923527324343506
+Validationdata: Accuracy of 5 is 0.934768841038632
+Validationdata: Accuracy of 6 is 0.8989037758830695
+Validationdata: Accuracy of 7 is 0.8960546282245827
+Validationdata: Overall accuracy is 0.88410488831337
+Validationdata F1 score: [0.85491665 0.87970389 0.87262535 0.87341005 0.91807038 0.92568203
+ 0.90164936 0.89182556]
+Validationdata F1 score: 0.8897354083345204
